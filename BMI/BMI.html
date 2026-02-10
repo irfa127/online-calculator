@@ -1,20 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="../BMI/style.css">
-    
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="../style.blog.css">
+    <link rel="stylesheet" href="style.css"> <!-- For specific overrides -->
 </head>
+
 <body>
     <div class="container">
-    <h1 id="heroname">BMI calculator</h1>
-    <p>Click the button below to calculate your BMI</p>
-    <button onclick="BMIcaluculator()">calculate BMI</button>
-    <div id="result"></div>
+        <div class="calculator-box">
+            <h2>BMI Calculator</h2>
+            <div class="input-group">
+                <label for="weight">Weight (kg)</label>
+                <input type="number" id="weight" placeholder="e.g. 70" required>
+            </div>
+            <div class="input-group">
+                <label for="height">Height (cm)</label>
+                <input type="number" id="height" placeholder="e.g. 175" required>
+            </div>
+
+            <button class="calculate-btn" onclick="calculateBMI()">Calculate BMI</button>
+            <div id="result" style="display: none;"></div>
+
+            <div style="text-align: center;">
+                <a href="../index.html" class="back-btn">Go Back</a>
+            </div>
+        </div>
     </div>
     <script src="script.js"></script>
 </body>
-</html>
 
+</html>

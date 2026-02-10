@@ -1,70 +1,21 @@
+/* Specific BMI Styles */
+/* Most styles are inherited from ../style.blog.css */
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+.calculator-box h2 {
+  color: #4db6ac;
+  /* Match the teal/green theme */
 }
 
-body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background-image: url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  color: #333;
+input:focus {
+  border-color: #4db6ac !important;
+  box-shadow: 0 0 10px rgba(77, 182, 172, 0.4) !important;
 }
 
-.container {
-  background-color: rgba(255, 255, 255, 0.85);
-  padding: 2.5rem;
-  border-radius: 16px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-  max-width: 500px;
-  width: 90%;
-  text-align: center;
+.calculate-btn {
+  background: linear-gradient(135deg, #4db6ac, #26a69a) !important;
+  box-shadow: 0 5px 15px rgba(38, 166, 154, 0.4) !important;
 }
 
-h1 {
-  font-size: 2.2rem;
-  margin-bottom: 1rem;
-  color: #2c3e50;
-  font-weight: 700;
-}
-
-p {
-  font-size: 1.1rem;
-  margin-bottom: 1.5rem;
-  color: #555;
-}
-
-button {
-  background-color: #3498db;
-  color: white;
-  border: none;
-  padding: 12px 24px;
-  font-size: 1.1rem;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: background-color 0.3s ease, transform 0.2s ease;
-}
-
-button:hover {
-  background-color: #2980b9;
-  transform: translateY(-2px);
-}
-
-button:active {
-  transform: translateY(0);
-}
-
-#result {
-  margin-top: 1.5rem;
-  font-size: 1.2rem;
-  font-weight: 600;
-  color: #2c3e50;
-  min-height: 24px;
+.calculate-btn:hover {
+  box-shadow: 0 8px 20px rgba(38, 166, 154, 0.6) !important;
 }
